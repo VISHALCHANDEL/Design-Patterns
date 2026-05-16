@@ -1,0 +1,5 @@
+This pattern is used to construct complex objects step by step.
+It is especially useful when 
+1. An object has many optional parameters
+2. Want to avoid constructor overloading
+3. Want to create immutable objects
