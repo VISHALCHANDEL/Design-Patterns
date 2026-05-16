@@ -1,0 +1,34 @@
+Adapter Pattern act as a bridge/translator between incompatible classes so they can work together
+
+
+Project 1.-----------------------------------------------------------
+
+Problem Statement
+
+We are building a music application.
+
+The application expects every music device to have this method:
+
+play()
+
+But we already have an old speaker system with method:
+
+playMusic()
+
+Problem:
+
+Application expects: play()
+Old speaker provides: playMusic()
+
+Project 2.------------------------------------------------------------
+Problem Statement
+
+Suppose you are building a real-world:
+
+E-Commerce Application
+
+Your application wants ONE standard payment method:
+
+pay(amount)
+
+But different third-party payment gateways provide different APIs.
